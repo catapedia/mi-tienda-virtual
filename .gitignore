@@ -1,0 +1,5 @@
+.env
+config_local.php
+.vscode/
+vendor/
+*.log
