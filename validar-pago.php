@@ -4,7 +4,7 @@ require_once __DIR__ . '/conexion.php';
 function procesarPagoYDespacho(PDO $pdo, int $idCompra, string $metodo, string $estadoPago, string $region): string
 {
     // 1. Validar confirmación de pago antes de descontar inventario
-    if ($estadoPago !== 'aprobado') {
+    if ($estadoPago = 'aprobado') {
         throw new DomainException('Pago no aprobado: no se descontó stock.');
     }
 
